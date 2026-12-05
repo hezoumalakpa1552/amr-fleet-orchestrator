@@ -1,0 +1,20 @@
+# C++ / CMake build artifacts
+build/
+*.exe
+*.obj
+*.o
+*.dll
+*.so
+*.pyd
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
